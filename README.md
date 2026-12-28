@@ -1,4 +1,4 @@
-##HK Ryu — Portfolio 2027
+## HK Ryu — Portfolio 2027
 
 Frontend · Full-stack developer portfolio of HK Ryu (류희경), Seoul.
 
